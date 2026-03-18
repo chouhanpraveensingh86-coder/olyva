@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Products | OLYVA Electrical Accessories</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins;
+background:#060606;
+color:white;
+}
+
+/* NAVBAR */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:rgba(0,0,0,0.7);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+height:42px;
+}
+
+nav a{
+margin-left:30px;
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ff7a18;
+}
+
+/* HERO */
+
+.hero{
+padding-top:150px;
+padding-bottom:80px;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:10px;
+}
+
+.hero p{
+color:#aaa;
+}
+
+/* PRODUCTS GRID */
+
+.section{
+padding:80px 10%;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:35px;
+}
+
+.card{
+background:#111;
+border-radius:12px;
+overflow:hidden;
+border:1px solid #222;
+transition:0.4s;
+text-decoration:none;
+color:white;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px rgba(255,122,24,0.4);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card h3{
+padding:18px;
+}
+
+/* FOOTER */
+
+footer{
+background:#050505;
+padding:60px 10%;
+text-align:center;
+color:#aaa;
+margin-top:80px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="OLYVA.jpeg">
+<b>OLYVA</b>
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Our Products</h1>
+
+<p>Explore the complete range of OLYVA electrical accessories</p>
+
+</section>
+
+<section class="section">
+
+<div class="products">
+
+<a class="card" href="switch.html">
+<img src="switch.jpg">
+<h3>Modular Switches</h3>
+</a>
+
+<a class="card" href="led.html">
+<img src="led.webp">
+<h3>LED Lighting</h3>
+</a>
+
+<a class="card" href="floodlight.html">
+<img src="floodlight.jfif">
+<h3>Flood Lights</h3>
+</a>
+
+<a class="card" href="streetlight.html">
+<img src="streetlight.webp">
+<h3>Street Lights</h3>
+</a>
+
+<a class="card" href="bulbholder.html">
+<img src="bulbholder.webp">
+<h3>Bulb Holders</h3>
+</a>
+
+<a class="card" href="plugtop.html">
+<img src="plugtop.avif">
+<h3>Plug Tops</h3>
+</a>
+
+<a class="card" href="socket.html">
+<img src="socket.jpg">
+<h3>Power Sockets</h3>
+</a>
+
+<a class="card" href="extensionboard.html">
+<img src="extensionboard.webp">
+<h3>Extension Boards</h3>
+</a>
+
+<a class="card" href="extensioncord.html">
+<img src="extensioncord.webp">
+<h3>Extension Cord</h3>
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 OLYVA Electrical Accessories</p>
+
+</footer>
+
+</body>
+</html>

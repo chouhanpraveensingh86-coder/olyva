@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>OLYVA Electrical Accessories</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins;
+background:#060606;
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:rgba(0,0,0,0.7);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+height:42px;
+}
+
+nav a{
+margin-left:30px;
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ff7a18;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+padding:0 10%;
+background:radial-gradient(circle at 30% 30%,#111,#050505);
+}
+
+.hero-content{
+max-width:650px;
+}
+
+.hero h1{
+font-size:78px;
+line-height:1.1;
+margin-bottom:20px;
+font-weight:700;
+}
+
+.hero span{
+color:#ff7a18;
+}
+
+.hero p{
+font-size:21px;
+color:#bbb;
+line-height:1.7;
+margin-bottom:40px;
+}
+
+.btn{
+background:linear-gradient(45deg,#ff7a18,#ffb347);
+padding:15px 34px;
+border-radius:40px;
+color:white;
+text-decoration:none;
+font-weight:600;
+}
+
+/* SECTION */
+
+.section{
+padding:120px 10%;
+}
+
+.section h2{
+font-size:42px;
+margin-bottom:50px;
+}
+
+/* FEATURES */
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+}
+
+.feature{
+background:#111;
+padding:40px;
+border-radius:12px;
+border:1px solid #222;
+transition:0.4s;
+}
+
+.feature:hover{
+transform:translateY(-12px) scale(1.02);
+border-color:#ff7a18;
+box-shadow:
+0 0 20px rgba(255,122,24,0.4),
+0 0 40px rgba(255,122,24,0.2);
+}
+
+.feature h3{
+color:#ff7a18;
+margin-bottom:10px;
+}
+
+/* PRODUCTS */
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:35px;
+}
+
+.card{
+background:#111;
+border-radius:12px;
+overflow:hidden;
+border:1px solid #222;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-12px);
+box-shadow:0 0 30px rgba(255,122,24,0.4);
+}
+
+.card img{
+width:100%;
+}
+
+.card h3{
+padding:18px;
+}
+
+/* TECH */
+
+.tech{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+}
+
+.tech img{
+width:100%;
+border-radius:10px;
+}
+
+.tech p{
+color:#bbb;
+line-height:1.7;
+}
+
+/* STATS */
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+}
+
+.stat{
+background:#111;
+padding:40px;
+border-radius:10px;
+text-align:center;
+}
+
+.stat h2{
+font-size:45px;
+color:#ff7a18;
+}
+
+/* CTA */
+
+.cta{
+background:linear-gradient(45deg,#ff7a18,#ffb347);
+padding:110px 10%;
+text-align:center;
+}
+
+.cta h2{
+font-size:44px;
+margin-bottom:10px;
+}
+
+/* FOOTER */
+
+footer{
+background:#050505;
+padding:70px 10%;
+text-align:center;
+color:#aaa;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+padding:14px 22px;
+border-radius:40px;
+color:white;
+text-decoration:none;
+font-weight:600;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="OLYVA.jpeg">
+<b>OLYVA</b>
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Powering Modern <span>Electrical Living</span></h1>
+
+<p>
+OLYVA delivers premium modular switches, LED lighting systems and advanced electrical accessories engineered for modern homes, commercial spaces and infrastructure projects.
+</p>
+
+<a class="btn" href="products.html">Explore Products</a>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Why Choose OLYVA</h2>
+
+<div class="features">
+
+<div class="feature">
+<h3>Premium Design</h3>
+<p>Modern switch designs created for stylish interiors.</p>
+</div>
+
+<div class="feature">
+<h3>Advanced Engineering</h3>
+<p>Electrical accessories engineered for durability.</p>
+</div>
+
+<div class="feature">
+<h3>Energy Efficient</h3>
+<p>LED technology designed to reduce power consumption.</p>
+</div>
+
+<div class="feature">
+<h3>Trusted Experience</h3>
+<p>Built on decades of electrical industry knowledge.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Where OLYVA Powers Spaces</h2>
+
+<div class="features">
+
+<div class="feature">
+<h3>Modern Homes</h3>
+<p>Elegant modular switches and lighting for homes.</p>
+</div>
+
+<div class="feature">
+<h3>Commercial Buildings</h3>
+<p>Reliable electrical accessories for offices.</p>
+</div>
+
+<div class="feature">
+<h3>Industrial Facilities</h3>
+<p>High performance lighting for factories.</p>
+</div>
+
+<div class="feature">
+<h3>Outdoor Infrastructure</h3>
+<p>Durable flood lights and street lighting.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Brand Strength</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h2>40+</h2>
+<p>Years Experience</p>
+</div>
+
+<div class="stat">
+<h2>100+</h2>
+<p>Products</p>
+</div>
+
+<div class="stat">
+<h2>500+</h2>
+<p>Retail Partners</p>
+</div>
+
+<div class="stat">
+<h2>2+</h2>
+<p>States Distribution</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Join The OLYVA Distribution Network</h2>
+
+<p>Become a distributor and grow with our electrical brand.</p>
+
+<br>
+
+<p>Call: 9949250561</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 OLYVA Electrical Accessories</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919949250561">WhatsApp</a>
+
+<script>
+
+const glow=document.createElement("div");
+glow.style.position="fixed";
+glow.style.width="500px";
+glow.style.height="500px";
+glow.style.borderRadius="50%";
+glow.style.background="radial-gradient(circle, rgba(255,122,24,0.25), transparent 60%)";
+glow.style.pointerEvents="none";
+glow.style.zIndex="0";
+glow.style.transform="translate(-50%,-50%)";
+
+document.body.appendChild(glow);
+
+document.addEventListener("mousemove", e=>{
+glow.style.left=e.clientX+"px";
+glow.style.top=e.clientY+"px";
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About OLYVA</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins;
+background:#060606;
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:rgba(0,0,0,0.7);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+height:42px;
+}
+
+nav a{
+margin-left:30px;
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ff7a18;
+}
+
+/* HERO */
+
+.hero{
+height:70vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:radial-gradient(circle at center,#111,#050505);
+}
+
+.hero h1{
+font-size:80px;
+}
+
+.hero span{
+color:#ff7a18;
+}
+
+/* SECTIONS */
+
+.section{
+padding:120px 10%;
+}
+
+.section h2{
+font-size:44px;
+margin-bottom:30px;
+}
+
+/* STORY */
+
+.story{
+max-width:900px;
+color:#bbb;
+line-height:1.8;
+font-size:18px;
+}
+
+/* CARDS */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:#111;
+padding:40px;
+border-radius:12px;
+border:1px solid #222;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px rgba(255,122,24,0.4);
+border-color:#ff7a18;
+}
+
+/* STATS */
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.stat{
+background:#111;
+padding:40px;
+text-align:center;
+border-radius:10px;
+}
+
+.stat h2{
+color:#ff7a18;
+font-size:48px;
+}
+
+/* TIMELINE */
+
+.timeline{
+border-left:2px solid #ff7a18;
+margin-top:40px;
+padding-left:30px;
+}
+
+.event{
+margin-bottom:40px;
+}
+
+.event h3{
+color:#ff7a18;
+}
+
+/* FOOTER */
+
+footer{
+background:#050505;
+padding:70px 10%;
+text-align:center;
+color:#aaa;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="OLYVA.jpeg">
+<b>OLYVA</b>
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>About <span>OLYVA</span></h1>
+
+</section>
+
+<section class="section">
+
+<h2>Our Story</h2>
+
+<p class="story">
+
+OLYVA is an emerging electrical accessories brand dedicated to delivering high-quality modular switches, LED lighting systems and electrical solutions for modern infrastructure. Built on decades of experience in the electrical industry, OLYVA focuses on innovation, safety and durability.  
+
+From residential spaces to commercial and industrial environments, our mission is to create electrical products that combine reliability with elegant design.
+
+</p>
+
+</section>
+
+<section class="section">
+
+<h2>Our Vision & Mission</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Our Vision</h3>
+
+<p>
+To become a trusted electrical accessories brand delivering reliable and innovative products across India.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Our Mission</h3>
+
+<p>
+To provide modern electrical solutions that combine design, safety and long-term durability for homes and businesses.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Our Commitment</h3>
+
+<p>
+We focus on consistent product quality, advanced engineering and dependable service for retailers and distributors.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Our Growth Journey</h2>
+
+<div class="timeline">
+
+<div class="event">
+<h3>1980+</h3>
+<p>Decades of experience in the electrical trade industry.</p>
+</div>
+
+<div class="event">
+<h3>2015</h3>
+<p>OLYVA brand officially established.</p>
+</div>
+
+<div class="event">
+<h3>Today</h3>
+<p>Expanding distribution across Telangana and Andhra Pradesh.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Brand Strength</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h2>40+</h2>
+<p>Years Industry Experience</p>
+</div>
+
+<div class="stat">
+<h2>100+</h2>
+<p>Electrical Products</p>
+</div>
+
+<div class="stat">
+<h2>500+</h2>
+<p>Retail Partners</p>
+</div>
+
+<div class="stat">
+<h2>2+</h2>
+<p>States Distribution</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 OLYVA Electrical Accessories</p>
+
+</footer>
+
+</body>
+</html>
